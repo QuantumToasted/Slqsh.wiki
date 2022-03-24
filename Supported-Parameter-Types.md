@@ -1,8 +1,7 @@
+# Parameter Types
 This is the default list of supported parameter/option types for commands. It can be expanded or modified via the [SlashCommandServiceConfiguration](../blob/master/Slqsh/SlashCommandServiceConfiguration.cs).
 
-Refer to [this file](../blob/master/Slqsh/Extensions/CommandExtensions.cs) for a more explicit list.
-
-## Disqord types
+## Disqord
 | Parameter type | Equivalent option type |
 | -------------- | ----------- |
 | `IRole` | `SlashCommandOptionType.Role` |
@@ -16,7 +15,7 @@ Refer to [this file](../blob/master/Slqsh/Extensions/CommandExtensions.cs) for a
 | `IMentionableEntity` | `SlashCommandOptionType.Mentionable` |
 | `IAttachment` | `SlashCommandOptionType.Attachment` |
 
-## CLR types
+## CLR
 | Parameter type | Equivalent option type |
 | -------------- | ----------- |
 | `string` | `SlashCommandOptionType.String` |
