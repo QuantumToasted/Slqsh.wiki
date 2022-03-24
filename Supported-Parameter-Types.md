@@ -2,9 +2,9 @@
 
 This is the default list of supported parameter/option types for commands. It can be expanded or modified via the [SlashCommandServiceConfiguration](../blob/master/Slqsh/SlashCommandServiceConfiguration.cs).
 
+## Disqord types
 | Parameter type | Option type |
 | -------------- | ----------- |
-| `string` | `SlashCommandOptionType.String` |
 | `IRole` | `SlashCommandOptionType.Role` |
 | `IUser` | `SlashCommandOptionType.User` |
 | `IMember` | `SlashCommandOptionType.User` |
@@ -13,10 +13,15 @@ This is the default list of supported parameter/option types for commands. It ca
 | `IVoiceChannel` | `SlashCommandOptionType.Channel` |
 | `ICategoryChannel` | `SlashCommandOptionType.Channel` |
 | `IThreadChannel` | `SlashCommandOptionType.Channel` |
-| `bool` | `SlashCommandOptionType.Boolean` |
-| `bool?` | `SlashCommandOptionType.Boolean` |
 | `IMentionableEntity` | `SlashCommandOptionType.Mentionable` |
 | `IAttachment` | `SlashCommandOptionType.Attachment` |
+
+## CLR types
+| Parameter type | Option type |
+| -------------- | ----------- |
+| `string` | `SlashCommandOptionType.String` |
+| `bool` | `SlashCommandOptionType.Boolean` |
+| `bool?` | `SlashCommandOptionType.Boolean` |
 | `int` | `SlashCommandOptionType.Integer` |
 | `uint` | `SlashCommandOptionType.Integer` |
 | `byte` | `SlashCommandOptionType.Integer` |
