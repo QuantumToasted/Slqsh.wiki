@@ -3,7 +3,7 @@
 This is the default list of supported parameter/option types for commands. It can be expanded or modified via the [SlashCommandServiceConfiguration](../blob/master/Slqsh/SlashCommandServiceConfiguration.cs).
 
 ## Disqord types
-| Parameter type | Option type |
+| Parameter type | Equivalent option type |
 | -------------- | ----------- |
 | `IRole` | `SlashCommandOptionType.Role` |
 | `IUser` | `SlashCommandOptionType.User` |
@@ -17,7 +17,7 @@ This is the default list of supported parameter/option types for commands. It ca
 | `IAttachment` | `SlashCommandOptionType.Attachment` |
 
 ## CLR types
-| Parameter type | Option type |
+| Parameter type | Equivalent option type |
 | -------------- | ----------- |
 | `string` | `SlashCommandOptionType.String` |
 | `bool` | `SlashCommandOptionType.Boolean` |
