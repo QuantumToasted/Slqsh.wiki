@@ -49,7 +49,7 @@ This is the default list of supported parameter/option types for commands. It ca
 # Custom type parsing
 At the moment, adding custom types via TypeParsers is supported, albeit a little wonky in implementation. The steps are simple:
 1. Create your own custom TypeParser implementation, inheriting from either `SlashCommandTypeParser<T>` or `SlashGuildCommandTypeParser<T>`, implementing its `ParseAsync` method.
-2. Override `AddTypeParsersAsync()`, adding your TypeParser (See [[Overriding SlashCommandService Behavior|Overriding SlashCommandService Behavior]]).
+2. Override `AddTypeParsersAsync()`, adding your TypeParser (see [[Overriding SlashCommandService Behavior|Overriding SlashCommandService Behavior]]).
 ```cs
 public override ValueTask AddTypeParsersAsync()
 {
