@@ -1,6 +1,6 @@
-(In case this page fails to get updated, refer to [this file](../blob/master/Slqsh/Extensions/CommandExtensions.cs) for an up-to-date (albeit in code) list.)
-
 This is the default list of supported parameter/option types for commands. It can be expanded or modified via the [SlashCommandServiceConfiguration](../blob/master/Slqsh/SlashCommandServiceConfiguration.cs).
+
+Refer to [this file](../blob/master/Slqsh/Extensions/CommandExtensions.cs) for a more explicit list.
 
 ## Disqord types
 | Parameter type | Equivalent option type |
