@@ -20,6 +20,8 @@ services.AddSlqsh<ExampleSlashCommandService>();
 Available methods for overriding are:
 | Method | Purpose |
 | ------ | --- |
+| `FilterModule` | Filters modules by type. Useful alongside a text command service for <br> filtering to only slash command modules. |
+| `BuildModule` | Performs additional work on unbuilt internal modules before they are built. |
 | `RegisterInternalCommandsAsync` | Registers internal Qmmands commands to be converted to slash commands.<br>Updates `RawCommands` and `Commands` properties. |
 | `RegisterSlashCommandsAsync` | Converts registered Qmmands commands to slash commands, <br> then adds, updates, or deletes them via the client accordingly.<br>Accesses and writes to the configured `CommandDataFilePath` / `CommandDataFileName`. |
 | `AddTypeParsersAsync` | Registers internal Qmmands type parsers for custom handling of parsed data.<br>Only needed if you plan to add additional type parsers.<br>Accesses the `Commands` property. |
